@@ -1,7 +1,7 @@
 {
   "name": "youtube-transcript-mcp",
-  "version": "1.0.0",
-  "description": "YouTube Transcript & Video Metadata MCP Server for Claude & Cursor. Extract clean transcripts, timestamps, and chapters.",
+  "version": "2.0.0",
+  "description": "Not working: YouTube transcripts is not available. Every tool returns an error and no data.",
   "type": "module",
   "bin": {
     "youtube-transcript-mcp": "./dist/index.js"
@@ -17,15 +17,7 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "claude",
-    "cursor",
-    "youtube",
-    "youtube-transcript",
-    "video-summarization",
-    "ai-notes",
-    "rag",
-    "smithery",
-    "glama"
+    "not-working"
   ],
   "author": "Abdul-Basit-Zahid",
   "license": "MIT",
