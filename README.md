@@ -3,6 +3,7 @@
 [![smithery badge](https://smithery.ai/badge/youtube-transcript-mcp)](https://smithery.ai/server/youtube-transcript-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![MCP](https://img.shields.io/badge/MCP-1.6.0-green.svg)](https://modelcontextprotocol.io/)
+[![Live Visitors](https://komarev.com/ghpvc/?username=Abdul-Basit-Zahid-youtube-transcript-mcp&label=Live+Visitors&color=0e75b6&style=flat)](https://github.com/Abdul-Basit-Zahid/youtube-transcript-mcp)
 
 YouTube Transcript & Video Metadata MCP Server for Claude & Cursor. Extract clean transcripts, timestamps, and chapters. Built for **Claude Desktop**, **Cursor IDE**, **Windsurf**, and **Cline**.
 
